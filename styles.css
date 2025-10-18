@@ -1,0 +1,387 @@
+/* Stil general */
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  background: #f4f4f4;
+}
+
+h1,h2,h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+
+
+
+/*header*/
+
+header.subpage-header h1 {
+  color: rgb(50, 0, 143);
+  text-align: center;
+  padding: 3rem 1rem;
+  font-size: 3rem;
+  margin: 0;
+}
+
+header.subpage-header h2 {
+  color: rgb(50, 0, 143);
+  text-align: center;
+  padding: 1rem 1rem;
+  font-size: 1rem;
+  margin: 0;
+
+}
+
+header.hero {
+  background: url('images/hero-bg.jpg') no-repeat center center/cover;
+  color: rgb(0, 26, 255);
+  text-align: center;
+  padding: 2rem 2rem;
+}
+
+header.hero h1 {
+  font-size: 3.5rem;
+  margin: 0;
+}
+
+header.hero nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+  margin-top: 1.5rem;
+}
+
+header.hero nav ul li a {
+  text-decoration: none;
+  color: rgb(0, 26, 255);
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border: 2px solid white;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+header.hero nav ul li a:hover {
+  background: rgb(0, 26, 255);
+  color: white;
+}
+
+
+
+
+/*intro*/
+.intro {
+  text-align: center;
+  padding: 1rem 1rem;
+  background: rgb(0, 26, 255);
+}
+
+.intro h2 {
+  font-size: 1.3rem;
+  margin: 0;
+  color: white;
+}
+
+
+
+
+/*sectiune carduri*/
+
+.featured-section {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 2rem;
+}
+
+
+/*card hompage*/
+.featured-section .card {
+  background: #82d3b5;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(163, 2, 128, 0.1);
+  width: 300px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.featured-section .card img {
+  width: 100%;
+  height: auto;
+}
+
+.featured-section .card h3 {
+  margin: 1rem 0;
+}
+
+.featured-section .card p {
+  padding: 0 1rem;
+  color: #666;
+}
+
+.featured-section .card .btn {
+  display: inline-block;
+  margin: 1rem 0;
+  padding: 0.5rem 1.5rem;
+  border-radius: 20px;
+  background: #333;
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.featured-section .card .btn:hover {
+  background: #777;
+}
+
+
+/*card galerie*/
+.featured-section .card1 {
+  background: rgb(50, 0, 143);
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(163, 2, 128, 0.1);
+  width: 300px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.featured-section .card1 img {
+  width: 100%;
+  height: auto;
+}
+
+.featured-section .card1 p {
+  padding: 0 1rem;
+  color: white;
+}
+
+
+/*card principal (paragraf)*/
+.featured-section .card2 {
+  background: rgb(202, 202, 202);
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(163, 2, 128, 0.1);
+  width: 70%;
+  overflow: hidden;
+  text-align: left;
+}
+
+.featured-section .card2 p {
+  padding: 0 1rem;
+  color: black;
+}
+
+.featured-section .card2 img {
+  width: 100%;
+  height: auto;
+}
+
+
+
+
+/*footer*/
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #222;
+  color: white;
+  overflow: hidden;
+}
+
+
+
+
+/*navbar*/
+
+.navbar {
+  overflow: hidden;
+  background-color: #333;
+  font-family: Arial;
+}
+
+/*Acasa si contact*/
+.navbar a {
+  float: left;
+  font-size: 20px;
+  color: #04AA6D;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+/* Mai multe */
+.dropdown {
+  float: left;
+  overflow: hidden;
+}
+
+.dropdown .dropbtn {
+  font-size: 20px;
+  border: none;
+  outline: none;
+  color: white;
+  padding: 14px 16px;
+  background-color: inherit;
+  font-family: inherit;
+  margin: 0;
+}
+
+.navbar a:hover,
+.dropdown:hover .dropbtn {
+  background-color: rgb(0, 26, 255);
+  color: white;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  float: none;
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {
+  background-color: #04AA6D;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+
+
+
+/* butoane inainte-inapoi*/
+
+a {
+  text-decoration: none;
+  display: inline-block;
+  padding: 8px 16px;
+}
+
+a:hover {
+  background-color: rgb(0, 26, 255);
+  color: white;
+}
+
+.previous {
+  background-color: #f1f1f1;
+  color: black;
+}
+
+.next {
+  background-color: #04AA6D;
+  color: white;
+}
+
+.round {
+  border-radius: 50%;
+}
+
+
+
+
+/* formular de contact */
+
+
+.contact-container{
+  height: 100vh;
+  width: 200px;
+  align-items:flex-start;
+  justify-content: space-evenly;
+  padding-left: 200px;
+}
+.contact-left{
+  display: flex;
+  flex-direction: column;
+  align-items:start ;
+  gap: 20px;
+}
+
+.contact-left-title h2{
+  font-weight: 300;
+  color: white;
+  font-size: 40px;
+  margin-bottom: 5px;
+  padding-top: 50px;
+}
+
+.contact-left-title hr{
+  border: none;
+  width: 425px;
+  height: 5px;
+  background-color: white;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.contact-inputs{
+  width: 400px;
+  height: 50px;
+  border: none;
+  outline: none;
+  padding-left: 25px;
+  font-weight: 500;
+  color:#666;
+  border-radius: 50px;
+}
+
+.contact-left textarea{
+  height: 140px;
+  padding-top: 15px;
+  border-radius: 20px;
+}
+
+.contact-inputs:focus{
+  border:2px solid #04AA6D;
+}
+
+.contact-inputs::placeholder{
+  color:#888
+}
+
+.contact-left button{
+ display: flex;
+ align-items: center;
+ padding: 15px 30px;
+ font-size: 16px;
+ color: white;
+ gap: 10px;
+ border: none;
+ border-radius: 50px;
+ background-color: #04AA6D;
+ cursor:pointer
+}
+
+.contact-left button:hover{
+  background-color: rgb(0, 26, 255);
+}
+
+.contact-textbox{
+  align-self: center;
+  padding-top: 200px;
+}
+
+.contact-textbox p{
+  font-family: 'Playfair Display';
+  color: white;
+  font-size: 30px;
+  margin-bottom: 5px;
+  text-align: center;
+}
